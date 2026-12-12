@@ -4,7 +4,7 @@ Param (
 )
 
 $projectPath = $PSScriptRoot
-$pesterVersion = '6.2.0'
+$pesterVersion = '6.3.0'
 $rabbitmqVersion = '4.4'
 
 $imageTag = 'local-test'
